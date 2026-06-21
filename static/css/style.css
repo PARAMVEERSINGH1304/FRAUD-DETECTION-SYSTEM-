@@ -1,0 +1,184 @@
+/* Hero Section */
+
+.hero-section{
+    padding:120px 0;
+    background:linear-gradient(
+        135deg,
+        #f8fafc,
+        #e2e8f0
+    );
+}
+
+/* Statistics */
+
+.stats-section{
+    padding:80px 0;
+}
+
+.stat-card{
+    border:none;
+    border-radius:20px;
+    padding:30px;
+}
+
+/* Features */
+
+.features-section{
+    padding:80px 0;
+    background:white;
+}
+
+.feature-card{
+    border:none;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+.feature-card:hover{
+    transform:translateY(-8px);
+}
+
+/* General Cards */
+
+.card{
+    border:none;
+}
+
+/* Footer */
+
+.footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+/* ===== Features Section ===== */
+
+.features-section{
+    padding:100px 0;
+    background:#ffffff;
+}
+
+.section-heading{
+    margin-bottom:30px;
+}
+
+.feature-badge{
+    background:#e0f2fe;
+    color:#0284c7;
+
+    padding:8px 18px;
+
+    border-radius:50px;
+
+    font-size:13px;
+    font-weight:600;
+
+    letter-spacing:1px;
+}
+
+.section-heading h2{
+    margin-top:20px;
+
+    font-size:42px;
+    font-weight:700;
+
+    color:#0f172a;
+}
+
+.section-heading p{
+    max-width:700px;
+
+    margin:15px auto 0;
+
+    color:#64748b;
+
+    font-size:18px;
+}
+
+.feature-card-pro{
+
+    background:#ffffff;
+
+    border-radius:24px;
+
+    padding:40px 30px;
+
+    height:100%;
+
+    border:1px solid #e5e7eb;
+
+    transition:all .3s ease;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.05);
+}
+
+.feature-card-pro:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+        0 20px 50px rgba(0,0,0,0.10);
+
+    border-color:#38bdf8;
+}
+
+.icon-box{
+
+    
+    width:75px;
+    height:75px;
+
+    background:#eff6ff;
+
+    border-radius:18px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    margin-bottom:25px;
+}
+
+.icon-box i{
+    font-size:32px;
+    color:#2563eb;
+}
+
+.feature-card-pro h4{
+
+    font-size:24px;
+    font-weight:600;
+
+    color:#0f172a;
+
+    margin-bottom:15px;
+}
+
+.feature-card-pro p{
+
+    color:#64748b;
+
+    line-height:1.8;
+}
+
+.feature-card-link{
+text-decoration:none;
+color:inherit;
+display:block;
+}
+
+.feature-card-link:hover{
+color:inherit;
+}
+
+.feature-card-pro{
+cursor:pointer;
+transition:all 0.3s ease;
+}
+
+.feature-card-pro:hover{
+transform:translateY(-8px);
+}

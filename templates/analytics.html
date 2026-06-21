@@ -1,0 +1,144 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="container py-5">
+
+```
+<div class="text-center mb-5">
+    <h1 class="fw-bold">Fraud Analytics Dashboard</h1>
+    <p class="text-muted">
+        Real-Time Fraud Detection Insights & Transaction Monitoring
+    </p>
+</div>
+
+<div class="row g-4 mb-5">
+
+    <div class="col-md-3">
+        <div class="card shadow border-0 text-center">
+            <div class="card-body">
+                <h6 class="text-muted">Total Transactions</h6>
+                <h2 class="fw-bold">284,807</h2>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card shadow border-0 text-center">
+            <div class="card-body">
+                <h6 class="text-muted">Fraud Cases</h6>
+                <h2 class="fw-bold text-danger">492</h2>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card shadow border-0 text-center">
+            <div class="card-body">
+                <h6 class="text-muted">Safe Transactions</h6>
+                <h2 class="fw-bold text-success">284,315</h2>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card shadow border-0 text-center">
+            <div class="card-body">
+                <h6 class="text-muted">Model Accuracy</h6>
+                <h2 class="fw-bold text-primary">99.9%</h2>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<div class="row g-4">
+
+    <div class="col-lg-8">
+
+        <div class="card shadow border-0">
+            <div class="card-body">
+                <h4 class="mb-4">Fraud Trend Analysis</h4>
+
+                <canvas id="lineChart"></canvas>
+
+            </div>
+        </div>
+
+    </div>
+
+    <div class="col-lg-4">
+
+        <div class="card shadow border-0">
+            <div class="card-body">
+                <h4 class="mb-4">Fraud Distribution</h4>
+
+                <canvas id="pieChart"></canvas>
+
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="card shadow border-0 mt-4">
+
+    <div class="card-body">
+
+        <h4 class="mb-4">Risk Level Distribution</h4>
+
+        <canvas id="barChart"></canvas>
+
+    </div>
+
+</div>
+```
+
+</div>
+
+<script>
+
+const lineCtx = document.getElementById('lineChart');
+
+new Chart(lineCtx, {
+    type: 'line',
+    data: {
+        labels: ['Jan','Feb','Mar','Apr','May','Jun'],
+        datasets: [{
+            label: 'Fraud Cases',
+            data: [25,40,38,52,60,48],
+            borderWidth: 3,
+            tension: 0.4
+        }]
+    }
+});
+
+const pieCtx = document.getElementById('pieChart');
+
+new Chart(pieCtx, {
+    type: 'doughnut',
+    data: {
+        labels: ['Safe Transactions','Fraud Transactions'],
+        datasets: [{
+            data: [284315,492]
+        }]
+    }
+});
+
+const barCtx = document.getElementById('barChart');
+
+new Chart(barCtx, {
+    type: 'bar',
+    data: {
+        labels: ['Low','Medium','High','Critical'],
+        datasets: [{
+            label: 'Risk Levels',
+            data: [150000,90000,35000,12000]
+        }]
+    }
+});
+
+</script>
+
+{% endblock %}
